@@ -1,0 +1,33 @@
+{
+  "name": "himpunan-profile-react-express-neon",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Company profile himpunan dengan React, Express, dan Neon PostgreSQL. Admin login memakai tabel users.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "nodemon server/local.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/local.js",
+    "db:init": "node server/scripts/init-db.js",
+    "db:seed": "node server/scripts/seed-admin.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "bcryptjs": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "jsonwebtoken": "latest",
+    "pg": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "latest",
+    "nodemon": "latest",
+    "vite": "latest"
+  }
+}
